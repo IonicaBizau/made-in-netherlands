@@ -12,7 +12,7 @@
     "projects"
   ],
   "license": "MIT",
-  "version": "1.0.10",
+  "version": "1.0.11",
   "main": "lib/index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
@@ -8830,7 +8830,6 @@
               "Self-hosted Error Tracking (Sentry-compatible)",
               "[:arrow_upper_right:](http://www.bugsink.com/)"
             ],
-
             [
               "398",
               "[@nvie](https://github.com/nvie)/[**times**](https://github.com/nvie/times)",
